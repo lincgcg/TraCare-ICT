@@ -285,3 +285,17 @@ CUDA_VISIBLE_DEVICES=0 python3 finetune.py      --pretrained_model_path enhancem
                                                 --mask fully_visible \
                                                 --labels_num X 
 ```
+
+## Citation
+
+If you are using the work in TraCare for academic work, please cite the paper:
+
+```
+@article{lin2026data,
+  title={Is the Data Really Noisy? Rethinking Traffic Filtering for Encrypted Traffic Classification},
+  author={Lin, Chungang and Zhang, Weiyao and Shen, Meng and Jiang, Yilong and Zuo, Tianyu and Luo, Haitong and Wang, Yequan and Meng, Xuying and Zhang, Yujun},
+  journal={IEEE Transactions on Dependable and Secure Computing},
+  year={2026},
+  publisher={IEEE}
+}
+```
